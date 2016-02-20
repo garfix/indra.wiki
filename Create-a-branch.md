@@ -9,6 +9,13 @@ This creates a new branch from the latest commit of the active branch.
 
 From here on the two branches will diverge. Any commit in the script will be done in the new branch.
 
+~~~
+$customer = $customerModel->loadCustomer($customerId);
+$customer->setBirthDate('1971-09-23');
+$customerModel->saveCustomer($customer);
+$domain->commit('Change birth date to 1971-09-23');
+~~~
+
 To save the branch's id for later, use
 
 ~~~
