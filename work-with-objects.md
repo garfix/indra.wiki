@@ -21,6 +21,15 @@ This will not actually write the object to the database. To do that, use:
 $domain->commit('Add customer Dr. Jones');
 ~~~
 
+Except for adding this commit to the active branch (which is _master_, by default), this also updates the branch view. Which allows you to query the objects of this type:
+
+~~~
+$rows = Context::getDB()->queryMultipleRows("
+       SELECT " . CustomerTable::NAME .  "
+       FROM " . $model->getCustomerTable() . "
+");
+~~~
+
 To load the object, and change it:
 
 ~~~
