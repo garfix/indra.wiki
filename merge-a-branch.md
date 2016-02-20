@@ -1,8 +1,8 @@
 To merge a branch (source) into another branch (target) use this code:
 
-Let's use merge the branch _topic branch_ into the active branch.
+Let's merge the branch _topic branch_ into the branch _some branch_.
 
-The active branch is _master_. If you want to merge the branch into a different branch than master, first change the active branch:
+At the start of a request, the default active branch is _master_. If you want to merge the branch into a different branch than master, first change the active branch:
 
 ~~~
 $someBranch = $domain->getBranchById($someBranchId);
