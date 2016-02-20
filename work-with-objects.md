@@ -3,6 +3,7 @@ Once you have created an object type, this is how you handle objects.
 First instantiate the model of your type (here: Customer)
 
 ~~~
+$domain = new Domain();
 $customerModel = new CustomerModel($domain);
 ~~~
 
@@ -16,6 +17,11 @@ $customerModel->saveCustomer($customer);
 
 This will not actually write the object to the database. To do that, use:
 
+~~~
+$domain->commit('Add customer Dr. Jones');
+~~~
+
+To load the object, and change it:
 
 ~~~
 $customer = $customerModel->loadCustomer($customerId);
