@@ -10,6 +10,7 @@ This creates a new branch from the latest commit of the active branch.
 From here on the two branches will diverge. Commits that follow in the script will be done in the new branch.
 
 ~~~
+$customerModel = new CustomerModel($domain);
 $customer = $customerModel->loadCustomer($customerId);
 $customer->setBirthDate('1971-09-23');
 $customerModel->saveCustomer($customer);
