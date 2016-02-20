@@ -23,12 +23,9 @@ To save the branch's id for later, use
 $branchId = $branch->getBranchId();
 ~~~
 
-To start an existing branch use either
+To start an existing branch use
 
 ~~~
-$branch = $domain->startBranch($branch);
-~~~
-or
-~~~
-$branch = $domain->startBranchById($branchId);
+$branch = $domain->getBranchById($branchId);
+$domain->startBranch($branch);
 ~~~
