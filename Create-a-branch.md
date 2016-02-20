@@ -5,7 +5,7 @@ $domain = new Domain();
 $branch = $domain->startNewBranch();
 ~~~
 
-This creates a new branch from the latest commit of the active branch. 
+This creates a new branch from the latest commit of the active branch. The default branch is _master_.
 
 From here on the two branches will diverge. Commits that follow in the script will be done in the new branch.
 
