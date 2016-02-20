@@ -7,7 +7,7 @@ $branch = $domain->startNewBranch();
 
 This creates a new branch from the latest commit of the active branch. 
 
-From here on the two branches will diverge. Any commit in the script will be done in the new branch.
+From here on the two branches will diverge. Commits that follow in the script will be done in the new branch.
 
 ~~~
 $customer = $customerModel->loadCustomer($customerId);
