@@ -105,3 +105,14 @@ class ProductType extends Type
 ~~~
 
 Note the warning: these classes are generated, and will be overwritten when "createClasses" is run again. So don't add any of your own code to it. It will be overwritten.
+
+As you can see here, both the object id and the attributes are 22-byte random identifiers (UUIDs). The attribute name "introductionName" is just syntactic sugar for the PHP code. In the database, the attribute is stored as "gRod23olFohIwbVObGuxco". The advantage is that a change of name does not influence the database.
+
+The advantage of not using autoincremented integers for object-ids is that they can be easily generated in different branches and then merged.
+
+What are these classes for? In short
+
+* Product: use this class to get / set attributes
+* ProductModel: use this class to load / save / remove objects
+* ProductTable: it contains the attribute names used in SQL queries
+* ProductType: it contains the type definition. you don't need it directly
