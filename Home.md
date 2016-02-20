@@ -1,6 +1,6 @@
 Welcome to the indra wiki!
 
-Create an object type
-[Create a branch](create-branch)
+* Create an object type
+* [Create a branch](create-a-branch)
 
 
