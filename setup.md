@@ -1,3 +1,45 @@
+## The database
+
 Create a MySQL database for your application, or use an existing database.
 
-Enter your credentials in config.ini.
+Enter the database credentials in config.ini.
+
+~~~
+[database]
+host = <hostname>
+db = <name-of-database>
+username = <username
+password = <password>
+~~~
+
+## Create necessary tables
+
+Execute this code once. Place it in an initialisation script.
+
+~~~
+$tableCreator = new TableCreator();
+$tableCreator->createBasicTables();
+~~~
+
+## Context
+
+The library has one class that keeps track of all dependencies you may want to customize in your application.
+
+Before using any part of the library in your script, set up this context. It needs to be done once per script, at the start.
+
+To set the name of the current user, create a custom class and assign an instance to the Context
+
+~~~
+class MyUserNameProvider extends UserNameProvider
+{
+    public function getUserName()
+    {
+        #todo: replace this with your means to get the name of the active user
+        return $this->getActiveUser()->getName();
+    }
+}
+
+Context::setUserNameProvider(new MyUserNameProvider());
+~~~
+
+Context provides some other ways to change "dependencies". These are only interesting for testing or extending the library.
