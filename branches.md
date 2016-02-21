@@ -5,7 +5,7 @@ _master_ is a special branch. It is motherless and it is the default branch (the
 
 ## GUIDs
 
-The binary(22) structures that you will encounter are what I call "indra-ids". They are 22-byte random alphanumeric identifiers. That means: a string of 22 random [a-zA-Z0-9] characters. Together they produce a globally unique identifier of 22^62 possibilities, which is somewhat over the standard 128 bits. 
+The binary(22) structures that you will encounter are what I call "indra-ids". They are 22-byte random alphanumeric identifiers. That means: a string of 22 random [a-zA-Z0-9] characters. Together they produce a globally unique identifier of 22^62 possibilities, which is somewhat over the standard 128 bits (that is commonly used to generate unique identifiers).
 
 ## Table structure
 
