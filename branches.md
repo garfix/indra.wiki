@@ -1,5 +1,3 @@
-# Branches
-
 A branch is a series of commits, that originated in a commit of another branch (the mother-commit).
 
 ## Master
