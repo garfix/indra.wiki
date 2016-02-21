@@ -1,5 +1,6 @@
 Welcome to the indra wiki!
 
+* [Setup](setup)
 * [Create an object type](create-an-object-type)
 * [Work-with-objects](work-with-objects)
 * [Create a branch](create-a-branch)
