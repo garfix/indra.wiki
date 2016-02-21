@@ -21,14 +21,22 @@ This will not actually write the object to the database. To do that, use:
 $domain->commit('Add customer Dr. Jones');
 ~~~
 
-Except for adding this commit to the active branch (which is _master_, by default), this also updates the branch view. Which allows you to query the objects of this type:
+Except for adding this commit to the active branch (which is _master_, by default), this also updates the branch view. 
+
+This brings us to querying objects. Objects are stored in regular database tables. These tables are generated and have UUIDs for identifiers. In order to deal with them in code, some constants and methods were generated to access these names in a human-readable way. Here's a simple example of 
 
 ~~~
-$rows = Context::getDB()->queryMultipleRows("
-       SELECT " . CustomerTable::NAME .  "
-       FROM " . $model->getCustomerTable() . "
-");
+$query = "SELECT " . CustomerTable::NAME . " FROM " . $model->getCustomerTable();
 ~~~
+
+You can execute query this query by using the database connection found in Context.
+
+~~~
+$rows = Context::getDB()->queryMultipleRows();
+~~~
+
+But you may also use your own database connection.
+
 
 To load the object, and change it:
 
