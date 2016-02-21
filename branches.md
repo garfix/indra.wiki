@@ -1,4 +1,4 @@
-A branch is a series of commits, that originated in a commit of another branch (the mother-commit).
+A branch is a series of commits, that originates in a commit of another branch (the mother-commit).
 
 ## Master
 _master_ is a special branch. It is motherless and it is the default branch (the one that is used if you don't specify a branch).
