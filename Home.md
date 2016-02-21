@@ -11,6 +11,6 @@ How to use the library
 
 The structures used
 
-* [Commits](commits)
 * [Branches](branches)
+* [Commits](commits)
 * [Branch views](branch-views)
