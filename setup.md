@@ -27,7 +27,7 @@ The library has one class that keeps track of all dependencies you may want to c
 
 Before using any part of the library in your script, set up this context. It needs to be done once per script, at the start.
 
-To set the name of the current user, create a custom class and assign an instance to the Context
+The name of the active user is used as part of the commit. It can be used to track who has made what changes. To set the name of the current user, create a custom class and assign an instance to the Context
 
 ~~~
 class MyUserNameProvider extends UserNameProvider
