@@ -31,6 +31,6 @@ The combination of _mother_branch_id_ / _mother_commit_index_ identifies the com
 
 It is well-possible to treat a branch as simply a pointer to its last commit. _Git_ does this, for example. Each commit then has a pointer to the previous commit. It is a linked list structure.
 
-This technique would be simpler to implement and I wanted to use it. However, they are not handy for many database queries. To query a series of commits in-order all commits would need to be loaded and ordered in PHP, before they could be used. For this reason of speed, I choose the one-mother-per-branch approach.
+This technique would be simpler to implement and I wanted to use it. However, it is not handy for some database queries. To query a series of commits in-order, all commits would need to be loaded and ordered in PHP, before they could be used. For this reason of speed, I choose the one-mother-per-branch approach.
 
 Combinations of the two approaches are thinkable, of course.
