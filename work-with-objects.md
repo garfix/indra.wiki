@@ -38,3 +38,5 @@ $customer->setBirthDate('1971-09-23');
 $customerModel->saveCustomer($customer);
 $domain->commit('Change birth date to 1971-09-23');
 ~~~
+
+It may be useful to save and/or remove multiple objects and commit them in a single commit. This way, it is easier to track and undo changes.
