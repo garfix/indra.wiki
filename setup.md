@@ -42,4 +42,14 @@ class MyUserNameProvider extends UserNameProvider
 Context::setUserNameProvider(new MyUserNameProvider());
 ~~~
 
+To have Indra use your existing database connection, use:
+
+~~~
+Context::setMySqli($db);
+~~~
+
+$db must be either mysqli, or a custom subclass of it.
+
+You can use this to make Indra use the same database connection that you use in the rest of your application.
+
 Context provides some other ways to change "dependencies". These are only interesting for testing or extending the library.
