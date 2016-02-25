@@ -5,7 +5,7 @@ Create a MySQL database for your application, or use an existing database.
 Tell Indra about your MySqli connection. This may be the default connection of your request.
 
 ~~~
-$mysqli = new mysqli('localhost', 'root', '', 'indra_test');
+$mysqli = new mysqli('<hostname>', '<username>', '<password>', '<database-name>');
 
 Context::setMySqli($mysqli);
 ~~~
