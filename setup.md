@@ -2,15 +2,15 @@
 
 Create a MySQL database for your application, or use an existing database.
 
-Enter the database credentials in config.ini.
+Tell Indra about your MySqli connection. This may be the default connection of your request.
 
 ~~~
-[database]
-host = <hostname>
-db = <name-of-database>
-username = <username
-password = <password>
+$mysqli = new mysqli('localhost', 'root', '', 'indra_test');
+
+Context::setMySqli($mysqli);
 ~~~
+
+Currently MySqli is the only database library supported.
 
 ## Create necessary tables
 
