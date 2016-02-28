@@ -9,7 +9,7 @@ How to use the library
 * [Merge two branches](merge-a-branch)
 * [Rebase a branche](rebase-a-branch)
 * [Undo a commit](undo-a-commit)
-* [Check out a commit](checkout-a-commit) todo
+* [Check out a commit](checkout-a-commit)
 
 The structures used
 
