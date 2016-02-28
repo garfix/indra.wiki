@@ -1,7 +1,9 @@
-A branch is a series of commits, that originates in a commit of another branch (the mother-commit).
+A branch is a chain of commits. Only the pointer to the last commit (head) is stored. 
+
+A branch has a "branch view" for each object type. This is just a flat table that stores all objects of an object type. It allows you to query objects from a branch with SQL, as you would in a normal database.
 
 ## Master
-_master_ is a special branch. It is motherless and it is the default branch (the one that is used if you don't specify a branch).
+_master_ is a special branch. It is the default branch (the one that is used if you don't specify a branch).
 
 ## GUIDs
 
@@ -14,23 +16,11 @@ Here is the creation statement:
 ~~~
 CREATE TABLE IF NOT EXISTS indra_branch (
     `branch_id`                 binary(22) not null,
-    `commit_index`              int not null,
-    `mother_branch_id`	        binary(22),
-    `mother_commit_index`       int,
+    `commit_id`                 binary(22) not null
     primary key (`branch_id`)
 ) engine InnoDB
 ~~~
 
 _branch_id_ is simply the identifier of the branch.
 
-_commit_index_ is the index of the _last_ commit in this branch.
-
-The combination of _mother_branch_id_ / _mother_commit_index_ identifies the commit in another branch. It is the commit that immediately preceded this branch.
-
-## Mother commit
-
-It is well-possible to treat a branch as simply a pointer to its last commit. _Git_ does this, for example. Each commit then has a pointer to the previous commit. It is a linked list structure.
-
-This technique would be simpler to implement and I wanted to use it. However, it is not handy for some database queries. To query a series of commits in-order, all commits would need to be loaded and ordered in PHP, before they could be used. For this reason of speed, I choose the one-mother-per-branch approach.
-
-Combinations of the two approaches are thinkable, of course.
+_commit_id_ is the id of the _last_ commit in this branch.
