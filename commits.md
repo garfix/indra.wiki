@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS indra_commit_type (
     `commit_id`                 binary(22) not null,
     `type_id`	                binary(22) not null,
     `diff`                      longtext,
-    primary key (`branch_id`, `type_id`, `commit_index`)
+    primary key (`branch_id`, `type_id`)
 ) engine InnoDB
 ~~~
 
