@@ -7,6 +7,7 @@ How to use the library
 * [Working with objects](work-with-objects)
 * [Create a branch](create-a-branch)
 * [Merge two branches](merge-a-branch)
+* [Rebase a branche](rebase-a-branch)
 * [Undo a commit](undo-a-commit)
 
 The structures used
