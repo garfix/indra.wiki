@@ -5,7 +5,7 @@ A commit is stored as a record in _indra_commit_. Its id is stored, along with t
 ~~~
 CREATE TABLE IF NOT EXISTS indra_commit (
     `commit_id`                 binary(22) not null,
-    `mother_commit_id`          binary(22) not null,
+    `mother_commit_id`          binary(22),
     `reason`	                varchar(255),
     `username`	                varchar(255),
     `datetime`                  datetime,
