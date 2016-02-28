@@ -23,3 +23,5 @@ Internally, these steps are performed. Suppose we rebase _target_ on top of _sou
 * The first one of these commits changes its _mother_commit_id_ to the head commit of _source_
 * The branch views of _target_ are removed and replaced by the branch views of _source_. This may mean that some old views (tables) are removed. The views are copied in a shallow way. Complete tables are not copied, just references to them.
 * All the diffs of the collected commits are performed on the new branch views of _target_
+
+Note that the branch itself, in the technical sense as a pointer to a commit, has not changed at all. Only the internal structure of its chain of commits has changed.
