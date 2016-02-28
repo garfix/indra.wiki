@@ -5,12 +5,15 @@ A commit is stored as a record in _indra_commit_. Its id is stored, along with t
 ~~~
 CREATE TABLE IF NOT EXISTS indra_commit (
     `commit_id`                 binary(22) not null,
+    `mother_commit_id`          binary(22) not null,
     `reason`	                varchar(255),
     `username`	                varchar(255),
     `datetime`                  datetime,
     primary key (`commit_id`)
 ) engine InnoDB
 ~~~
+
+_mother_commit_id_ is a pointer to the previous commit. A branch is then simply a linked list of commits. The first commit of master has mother commit of null, the others all have a mother commit.
 
 The changes made in the commit are collected per object type. This allows for querying for all commits of just a single object type.
 
