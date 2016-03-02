@@ -19,9 +19,8 @@ $domain->mergeBranch($topicBranch, "Merge topic branch into master");
 Internally, the library goes through these steps:
 
 * it searches for the commit that forms the forking point between the two branches.
-* all commits from this point up to the head of _topic branch_ are then collected and grouped into a single new commit.
-* this new commit is then added to _some branch_
+* all commits from this point up to the head of _topic branch_ are run on the active branch.
+* a new commit is added to the active branch, that keeps track of the head of the _topic branch_ as its "father commit"
 
-This is different from the way Git works, for example. I choose for this option to keep the branches simpler. The main difference lies in the fact that Git keeps two parents for a merge commit. This library keeps only one. 
+When a topic branch was merged before, it will be merged only from the point it left off last time. This is the point that was marked as the father commit.
 
-I am presuming that the separate commits of the topic branch are not relevant to keep around. Further, this scheme allows me to actually remove the commits of the topic branch completely, in an almost trivial way.
