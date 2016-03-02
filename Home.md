@@ -16,3 +16,4 @@ The structures used
 * [Branches](branches)
 * [Commits](commits)
 * [Branch views](branch-views)
+* [Snapshots](snapshots)
