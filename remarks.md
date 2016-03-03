@@ -1,0 +1,3 @@
+Some remarks that may be of use
+
+* When using this library, keep your tables small. They have to copied around, which takes time, and need to be stored, which takes space. So small tables makes working with the library much more of a pleasure.
