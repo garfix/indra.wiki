@@ -21,3 +21,4 @@ The structures used
 And some more thoughts
 
 * [Design assumptions](design assumptions)
+* [Remarks](remarks)
