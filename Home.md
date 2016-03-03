@@ -17,3 +17,7 @@ The structures used
 * [Commits](commits)
 * [Branch views](branch-views)
 * [Snapshots](snapshots)
+
+And some more thoughts
+
+* [Design assumptions](design assumptions)
