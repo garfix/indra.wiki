@@ -16,11 +16,12 @@ Here is the creation statement:
 ~~~
 CREATE TABLE IF NOT EXISTS indra_branch (
     `branch_id`                 binary(22) not null,
-    `commit_id`                 binary(22) not null
+    `branch_name`               varchar(255),
+    `head_commit_id`            binary(22) not null
     primary key (`branch_id`)
 ) engine InnoDB
 ~~~
 
 _branch_id_ is simply the identifier of the branch.
 
-_commit_id_ is the id of the _last_ commit in this branch.
+_head_commit_id_ is the id of the _last_ commit in this branch.
