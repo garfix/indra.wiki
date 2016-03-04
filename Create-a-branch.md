@@ -2,7 +2,7 @@ To create a new branch, use this code:
 
 ~~~
 $domain = new Domain();
-$branch = $domain->startNewBranch();
+$branch = $domain->startNewBranch("Suggested customers");
 ~~~
 
 This creates a new branch from the latest commit of the active branch. The default branch is _master_.
