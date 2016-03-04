@@ -6,6 +6,7 @@ How to use the library
 * [Create an object type](create-an-object-type)
 * [Working with objects](work-with-objects)
 * [Create a branch](create-a-branch)
+* [Show a commit history](commit-history)
 * [Merge two branches](merge-a-branch)
 * [Rebase a branche](rebase-a-branch)
 * [Undo a commit](undo-a-commit)
