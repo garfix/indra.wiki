@@ -4,6 +4,6 @@ These ideas have not been worked out at the moment. They should be:
 * It is not okay to just undo _any_ commit. Other commits depend on it. There should be a system that checks if a given undo is allowed, given its successive dependent commits.
 * It should be possible to define indexes on the type and to create and copy them on the database tables.
 
-I don't have any plans to work on this project. It is a proof-of-concept. To make it ready for production, it needs a lot of work. If you are interested in this, fork the project, or extend it, and, if it is of reasonable quality, I will merge it.
+This project is a proof-of-concept. To make it ready for production, it needs a lot of work. If you are interested in this, fork the project, or extend it, and, if it is of reasonable quality, I will merge it.
 
 You are free to contact me about this project. I would be happy to speak to a kindred soul :)
