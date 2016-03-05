@@ -1,8 +1,8 @@
 To remove a branch, use 
 
-~~
+~~~
 $domain->removeBranch($branch);
-~~
+~~~
 
 This performs the following actions:
 
