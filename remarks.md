@@ -4,6 +4,7 @@
 * The "Context" class is an example of the "Ambient context" dependency injection design pattern. It keeps track o f all dependencies with the outside world.
 * This library creates, alters and deletes tables. These tables cause MySQL transactions to commit prematurely. This is important to know while testing, but also when the library is embedded in application code that uses transactions.
 * It seems possible, in principle, to link two Indra databases, and push a branch in one database to another database. It's just an idea ;)
+* All Domain methods presume there is an active branch (and commit) upon which these methods are performed. So there is an implicit parameter to all these methods. The only exception is "removeBranch" which acts on a different branch. This was done to prevent you from sawing off the branch that you sit on :) This would would make the active branch a deleted branch and this is undesirable, of course.
 
 ## Comparing Indra to other version control systems
 
