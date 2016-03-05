@@ -9,5 +9,5 @@
 ## Comparing Indra to other version control systems
 
 * Is Indra a sort of Git for data? No, not really. An attempt was made to resemble Git's conceptual model. Indra's command names have been derived from Git. The commit and branch structures resemble Git.
-* But Indra does not copy the lower level implementations of Git. Indra has nothing of the trees that Git uses. In Git, each commit is a complete state of the repository. In storing diffs, Indra is much more like SVN. One has to choose the implementation that best suits the domain. A relational database does not have the tree structure that a file system does. Database size is also more precious then file system size.
+* But Indra does not copy the lower level implementations of Git. Indra has nothing of the trees that Git uses. In Git, each commit is a complete state of the repository. In storing diffs, Indra is much more like SVN. One has to choose the implementation that best suits the domain. A relational database does not have the tree structure that a file system does. Database size is also more precious than file system size.
 * Indra is not distributed, like Git. It does not have push/fetch commands.
