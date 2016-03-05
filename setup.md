@@ -1,6 +1,6 @@
 ## The database
 
-Create a MySQL database for your application, or use an existing database.
+Create a MySQL database for your application, or use an existing database. Make sure you have set up a default character set present. Indra does not presume any.
 
 Tell Indra about your MySqli connection. This may be the default connection of your request.
 
